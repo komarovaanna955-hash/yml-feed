@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-11-30 18:03">
+<yml_catalog date="2026-12-01 13:43">
   <shop>
     <name>Barbaris</name>
     <company>Barbaris</company>
@@ -245,6 +245,16 @@
         <url>https://barbaris66.ru/product/marathon-apparat-n2r_h37ln--bez-pedali</url>
         <description>MARATHON АППАРАТ N2R/H37LN, без педали. Товар в наличии.</description>
         <vendorCode>207360</vendorCode>
+      </offer>
+      <offer id="19676" available="true">
+        <name>Мини баф-шлифовщик, цвет в ассортименте, 50 шт</name>
+        <price>250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>47</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_1848.jpg</picture>
+        <url>https://barbaris66.ru/product/mini-baf-shlifovschik</url>
+        <description>Мини баф-шлифовщик, цвет в ассортименте, 50 шт. Товар в наличии.</description>
+        <vendorCode>19676</vendorCode>
       </offer>
       <offer id="53393" available="true">
         <name>LOVELY Клей для наращивания ресниц &quot;Focus&quot; черный, 6 мл</name>
@@ -587,6 +597,16 @@
         <url>https://barbaris66.ru/product/bazovoe-pokryitie-dlya-gel-laka-STRONG-Uno-30-ml4</url>
         <description>UNO База Strong, 30мл. Товар в наличии.</description>
         <vendorCode>102275</vendorCode>
+      </offer>
+      <offer id="131895" available="true">
+        <name>Гидрогелевые патчи для изоляции нижних ресниц, 50 пар</name>
+        <price>290</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>34</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_15217.jpg</picture>
+        <url>https://barbaris66.ru/product/gidrogelevyie-patchi-dlya-izolyatsii-nijnih-resnits-50-par</url>
+        <description>Гидрогелевые патчи для изоляции нижних ресниц, 50 пар. Товар в наличии.</description>
+        <vendorCode>131895</vendorCode>
       </offer>
       <offer id="170706" available="true">
         <name>LOVELY Клей для наращивания ресниц &quot;Tornado&quot; черный, 3 мл</name>
