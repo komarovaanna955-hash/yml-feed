@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-02 14:46">
+<yml_catalog date="2026-12-03 19:13">
   <shop>
     <name>Barbaris</name>
     <company>Barbaris</company>
@@ -123,6 +123,18 @@
         <url>https://barbaris66.ru/product/apparat-Strong-210_105L-bez-pedali-s-sumkoy-35-000-ob_min-koreya-original</url>
         <description>STRONG Аппарат 210/105L без педали, с сумкой, Корея. Товар в наличии.</description>
         <vendorCode>8</vendorCode>
+      </offer>
+      <offer id="208548" available="true">
+        <name>4BLANC Вытяжка ALIZE с настольным креплением</name>
+        <price>33800</price>
+        <currencyId>RUB</currencyId>
+        <oldprice>47990</oldprice>
+        <old_price>47990</old_price>
+        <categoryId>13</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_39817.jpg</picture>
+        <url>https://barbaris66.ru/product/4blank-vyityajka-alize-s-nastolnyim-krepleniem</url>
+        <description>4BLANC Вытяжка ALIZE с настольным креплением. Товар в наличии.</description>
+        <vendorCode>208548</vendorCode>
       </offer>
       <offer id="189008" available="true">
         <name>SUN 1 NEW Лампа с кварцевыми диодами, 48W</name>
@@ -475,16 +487,6 @@
         <description>LOVELY Клей для наращивания ресниц &quot;Cleopatra&quot; черный, 5 мл. Товар в наличии.</description>
         <vendorCode>13061</vendorCode>
       </offer>
-      <offer id="23678" available="true">
-        <name>ОПТИМАКС ПРОФ концентрат для инструментов и поверхностей, 1 л</name>
-        <price>705</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>55</categoryId>
-        <picture>https://barbaris66.ru/public/dir_files/items/image_8217.jpg</picture>
-        <url>https://barbaris66.ru/product/sredstvo-dlya-dezinfektsii-optimaks-prof--1-l</url>
-        <description>ОПТИМАКС ПРОФ концентрат для инструментов и поверхностей, 1 л. Товар в наличии.</description>
-        <vendorCode>23678</vendorCode>
-      </offer>
       <offer id="177341" available="true">
         <name>MOODNAIL Топ FIX, 10 мл</name>
         <price>369</price>
@@ -525,6 +527,16 @@
         <url>https://barbaris66.ru/product/Y-SN-103-nojnitsyi-dlya-kutikulyi</url>
         <description>YOKO Ножницы для кутикулы Y SN 103. Товар в наличии.</description>
         <vendorCode>17549</vendorCode>
+      </offer>
+      <offer id="6539" available="true">
+        <name>GEL-OFF Обезжириватель PREMIUM, 1000 мл</name>
+        <price>775</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_6775.jpg</picture>
+        <url>https://barbaris66.ru/product/GEL-OFF-obezjirivatel-Cleaner-Professional-PREMIUM-1000-ml</url>
+        <description>GEL-OFF Обезжириватель PREMIUM, 1000 мл. Товар в наличии.</description>
+        <vendorCode>6539</vendorCode>
       </offer>
       <offer id="29738" available="true">
         <name>UNO База Strong, 16 мл</name>
@@ -577,16 +589,6 @@
         <url>https://barbaris66.ru/product/holy-molly-baza-rubber--15-ml</url>
         <description>HOLY MOLLY База RUBBER, 15 мл. Товар в наличии.</description>
         <vendorCode>152249</vendorCode>
-      </offer>
-      <offer id="98221" available="true">
-        <name>SMART Молекулярное масло Fresh fruit, 100 мл</name>
-        <price>1650</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>28</categoryId>
-        <picture>https://barbaris66.ru/public/dir_files/items/image_23176.jpg</picture>
-        <url>https://barbaris66.ru/product/SMART-molekulyarnoe-maslo-Fresh-fruit-100-ml</url>
-        <description>SMART Молекулярное масло Fresh fruit, 100 мл. Товар в наличии.</description>
-        <vendorCode>98221</vendorCode>
       </offer>
       <offer id="102275" available="true">
         <name>UNO База Strong, 30мл</name>
@@ -767,16 +769,6 @@
         <description>NAIL REPUBLIC Топ PROTECTOR без UV фильтра, 15 мл. Товар в наличии.</description>
         <vendorCode>153695</vendorCode>
       </offer>
-      <offer id="137389" available="true">
-        <name>STERITIMER Пакет комбинированный плоский 100х200 мм, 100 шт</name>
-        <price>355</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>58</categoryId>
-        <picture>https://barbaris66.ru/public/dir_files/items/image_30062.jpg</picture>
-        <url>https://barbaris66.ru/product/STERITIMER-paket-kombinirovannyiy-ploskiy-100h200-mm-100-sht</url>
-        <description>STERITIMER Пакет комбинированный плоский 100х200 мм, 100 шт. Товар в наличии.</description>
-        <vendorCode>137389</vendorCode>
-      </offer>
       <offer id="181611" available="true">
         <name>BLIQUE Набор 5 шт алмазных фрез пламя красная 2.3х10 мм Казань НВ13</name>
         <price>400</price>
@@ -808,6 +800,18 @@
         <url>https://barbaris66.ru/product/nail-republic-gel-dlya-modelirovaniya-03_1--15-gr</url>
         <description>NAIL REPUBLIC Гель для моделирования №03/1, 15 гр. Товар в наличии.</description>
         <vendorCode>224863</vendorCode>
+      </offer>
+      <offer id="229699" available="true">
+        <name>BENOVY Перчатки нитриловые черные 3 гр 100 штук/50 пар (M/Средние)</name>
+        <price>495</price>
+        <currencyId>RUB</currencyId>
+        <oldprice>595</oldprice>
+        <old_price>595</old_price>
+        <categoryId>23</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_42446.jpg</picture>
+        <url>https://barbaris66.ru/product/m211k3-perchatki-meditsinskie-diagnosticheskie-smotrovyie-odnorazovyie-nesterilnyie-benovy-nitrilovyie-teksturirovannyie-na-paltsah-neopudrennyie-s-odnokratnoy-hlorinatsiey-manjeta-s-valikom-tsvet-chernyiy--razmer-m-50_500</url>
+        <description>BENOVY Перчатки нитриловые черные 3 гр 100 штук/50 пар (M/Средние). Товар в наличии.</description>
+        <vendorCode>229699</vendorCode>
       </offer>
       <offer id="107019" available="true">
         <name>NAIL REPUBLIC Гель-лак №000 Белый экстра, 10 мл</name>
