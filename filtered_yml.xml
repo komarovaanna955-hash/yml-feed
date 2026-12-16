@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-16 05:29">
+<yml_catalog date="2026-12-16 23:42">
   <shop>
     <name>Barbaris</name>
     <company>Barbaris</company>
@@ -453,17 +453,6 @@
         <description>MARATHON АППАРАТ CHAMPION 3/H37LN, без педали. Товар в наличии.</description>
         <vendorCode>217923</vendorCode>
       </offer>
-      <offer id="13061" available="true">
-        <name>LOVELY Клей для наращивания ресниц &quot;Cleopatra&quot; черный, 5 мл</name>
-        <vendor>Россия</vendor>
-        <price>1518</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>34</categoryId>
-        <picture>https://barbaris66.ru/public/dir_files/items/image_487.jpg</picture>
-        <url>https://barbaris66.ru/product/kley-chernyiy-Lovely-Cleopatra-5-ml</url>
-        <description>LOVELY Клей для наращивания ресниц &quot;Cleopatra&quot; черный, 5 мл. Товар в наличии.</description>
-        <vendorCode>13061</vendorCode>
-      </offer>
       <offer id="23678" available="true">
         <name>ОПТИМАКС ПРОФ концентрат для инструментов и поверхностей, 1 л</name>
         <price>705</price>
@@ -473,6 +462,17 @@
         <url>https://barbaris66.ru/product/sredstvo-dlya-dezinfektsii-optimaks-prof--1-l</url>
         <description>ОПТИМАКС ПРОФ концентрат для инструментов и поверхностей, 1 л. Товар в наличии.</description>
         <vendorCode>23678</vendorCode>
+      </offer>
+      <offer id="42923" available="true">
+        <name>BENOVY Перчатки нитриловые голубые 3 гр 100 штук/50 пар (S/Малые) Малайзия</name>
+        <vendor>Россия</vendor>
+        <price>555</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>22</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_11391.jpg</picture>
+        <url>https://barbaris66.ru/product/perchatki-BENOVY-nitrilovyie-nebesno-golubyie-100-shtuk_50-par-S_malyie</url>
+        <description>BENOVY Перчатки нитриловые голубые 3 гр 100 штук/50 пар (S/Малые) Малайзия. Товар в наличии.</description>
+        <vendorCode>42923</vendorCode>
       </offer>
       <offer id="177341" available="true">
         <name>MOODNAIL Топ FIX, 10 мл</name>
@@ -493,6 +493,18 @@
         <url>https://barbaris66.ru/product/F-FREZA-freza-tverdosplavnaya-konus-sirenevyiy-s-krupnoy-krestoobraznoy-narezkoy-907102-t85</url>
         <description>F-FREZA ТВС фреза конус сиреневая с крестообразно-поперечной нарезкой Т85. Товар в наличии.</description>
         <vendorCode>134982</vendorCode>
+      </offer>
+      <offer id="229707" available="true">
+        <name>BENOVY Перчатки нитриловые черные 3 гр 100 штук/50 пар (S/Малые) Малайзия</name>
+        <price>495</price>
+        <currencyId>RUB</currencyId>
+        <oldprice>595</oldprice>
+        <old_price>595</old_price>
+        <categoryId>22</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_42445.jpg</picture>
+        <url>https://barbaris66.ru/product/m211k2-perchatki-meditsinskie-diagnosticheskie-smotrovyie-odnorazovyie-nesterilnyie-benovy-nitrilovyie-teksturirovannyie-na-paltsah-neopudrennyie-s-odnokratnoy-hlorinatsiey-manjeta-s-valikom-tsvet-chernyiy--razmer-s-50_500</url>
+        <description>BENOVY Перчатки нитриловые черные 3 гр 100 штук/50 пар (S/Малые) Малайзия. Товар в наличии.</description>
+        <vendorCode>229707</vendorCode>
       </offer>
       <offer id="170699" available="true">
         <name>LOVELY Клей для наращивания ресниц &quot;Marvel&quot; черный, 3 мл</name>
@@ -692,6 +704,17 @@
         <description>BEAJOY Простыни одноразовые в рулоне 70*200 см спанбонд 10 гр/м2, белый, 100 шт. Товар в наличии.</description>
         <vendorCode>42911</vendorCode>
       </offer>
+      <offer id="42919" available="true">
+        <name>BENOVY Перчатки нитриловые голубые 3 гр 100 штук/50 пар (M/Средние) Малайзия</name>
+        <vendor>КМИЗ</vendor>
+        <price>555</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>22</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_11392.jpg</picture>
+        <url>https://barbaris66.ru/product/perchatki-BENOVY-nitrilovyie-nebesno-golubyie-100-shtuk_50-par-M_srednie</url>
+        <description>BENOVY Перчатки нитриловые голубые 3 гр 100 штук/50 пар (M/Средние) Малайзия. Товар в наличии.</description>
+        <vendorCode>42919</vendorCode>
+      </offer>
       <offer id="169546" available="true">
         <name>BSG Hard Топ c усиленным уф-фильтром без л/с, 20 мл</name>
         <price>650</price>
@@ -763,6 +786,16 @@
         <url>https://barbaris66.ru/product/nabor-5-sht-almaznyih-frez-plamya-krasnaya-23h10-mm-rossiya-kazan-a463</url>
         <description>BLIQUE Набор 5 шт алмазных фрез пламя красная 2.3х10 мм Казань НВ13. Товар в наличии.</description>
         <vendorCode>181611</vendorCode>
+      </offer>
+      <offer id="45558" available="true">
+        <name>BENOVY Перчатки нитриловые белые 3,5 гр 100 штук/50 пар (S/Малые) Китай</name>
+        <price>710</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>22</categoryId>
+        <picture>https://barbaris66.ru/public/dir_files/items/image_12048.jpg</picture>
+        <url>https://barbaris66.ru/product/perchatki-BENOVY-nitrilovyie-belyie-100-shtuk_50-par-S_malyie</url>
+        <description>BENOVY Перчатки нитриловые белые 3,5 гр 100 штук/50 пар (S/Малые) Китай. Товар в наличии.</description>
+        <vendorCode>45558</vendorCode>
       </offer>
       <offer id="224863" available="true">
         <name>NAIL REPUBLIC Гель для моделирования №03/1, 15 гр</name>
