@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-27 21:47">
+<yml_catalog date="2026-12-28 04:19">
   <shop>
     <name>Barbaris</name>
     <company>Barbaris</company>
@@ -517,16 +517,6 @@
         <url>https://barbaris66.ru/product/perchatki-BENOVY-nitrilovyie-nebesno-golubyie-100-shtuk_50-par-S_malyie</url>
         <description>BENOVY Перчатки нитриловые голубые 3 гр 100 штук/50 пар (S/Малые) Малайзия. Товар в наличии.</description>
         <vendorCode>42923</vendorCode>
-      </offer>
-      <offer id="177341" available="true">
-        <name>MOODNAIL Топ FIX, 10 мл</name>
-        <price>369</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>75</categoryId>
-        <picture>https://barbaris66.ru/public/dir_files/items/image_36061.jpg</picture>
-        <url>https://barbaris66.ru/product/moodnail-top-fix--10-ml</url>
-        <description>MOODNAIL Топ FIX, 10 мл. Товар в наличии.</description>
-        <vendorCode>177341</vendorCode>
       </offer>
       <offer id="134982" available="true">
         <name>F-FREZA ТВС фреза конус сиреневая с крестообразно-поперечной нарезкой Т85</name>
